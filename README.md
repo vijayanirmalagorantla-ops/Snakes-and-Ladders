@@ -1,0 +1,1 @@
+The aim of the game is to reach square 100, at the top of the board. You move squares depending on the number that the dice is rolled. But the twist is that there are Snakes randomly in the board, if you land on one of the snake's head, you'll go down and restart at the snake's tail. But there are ladders that can help you go up and skip some squares.
